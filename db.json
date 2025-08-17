@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "company": "TechCorp Nigeria",
+      "location": "Lagos",
+      "salary": "₦380,000 - ₦500,000",
+      "type": "Full-time",
+      "description": "React experience required. Minimum 3 years experience building web applications.",
+      "sector": "Technology",
+      "requirements": "Bachelor's degree in Computer Science or related field. Proficient in React, JavaScript, and CSS."
+    },
+    {
+      "id": 2,
+      "title": "Healthcare Assistant",
+      "company": "City Hospital",
+      "location": "Abuja",
+      "salary": "₦180,000 - ₦250,000",
+      "type": "Full-time",
+      "description": "Medical certification needed. Previous hospital experience preferred.",
+      "sector": "Healthcare",
+      "requirements": "Certified Nursing Assistant license. Minimum 1 year experience in healthcare setting."
+    }
+  ]
+}

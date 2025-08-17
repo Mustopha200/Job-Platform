@@ -1,0 +1,79 @@
+.career-tips-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.tip-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.tip-section h2 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.read-tips-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.read-tips-btn:hover {
+  background: #1b913e;
+  transform: translateY(-1px);
+}
+
+.tips-content {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.tips-content h3 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.tips-content ul {
+  padding-left: 1.5rem;
+}
+
+.tips-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .career-tips-container {
+    padding: 1rem;
+  }
+  
+  .tip-section {
+    padding: 1rem;
+  }
+}
