@@ -1,10 +1,10 @@
 .hero {
   background: linear-gradient(135deg, #38b166 0%, #128d41 100%);
   color: white;
-  padding: 1.5rem 0 4rem;
+  padding: 1rem 0 3rem;
   position: relative;
   overflow: hidden;
-  width: 100vw;
+  width: 100%;
 }
 
 .hero::before {
@@ -18,7 +18,7 @@
 }
 
 .hero-container {
-  width: min(1200px, 90%);
+  width: min(1200px, 92%);
   margin: 0 auto;
   position: relative;
   z-index: 2;
@@ -28,113 +28,116 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .logo {
-  font-size: 1.8rem;
+  font-size: clamp(1.5rem, 6vw, 1.8rem);
   font-weight: 700;
   letter-spacing: -0.5px;
 }
 
 .hero-content {
   text-align: center;
-  padding: 0 1rem;
+  padding: 0 0.5rem;
 }
 
 .hero-text h2 {
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(1.8rem, 7vw, 3rem);
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: 0.8rem;
   line-height: 1.2;
 }
 
 .hero-text p {
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-size: clamp(1rem, 3vw, 1.25rem);
   opacity: 0.9;
-  margin-bottom: 2.5rem;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  margin-bottom: 2rem;
+  max-width: 100%;
+  line-height: 1.5;
 }
 
 .search-container {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-direction: column;
   gap: 1rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
+  width: 100%;
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
 }
 
 .search-input {
-  flex: 1;
-  min-width: 250px;
+  width: 100%;
   position: relative;
 }
 
 .search-input input {
   width: 100%;
-  padding: 1rem 1rem 1rem 2.5rem;
+  padding: 0.9rem 0.9rem 0.9rem 2.3rem;
   border: none;
   border-radius: 8px;
   font-size: 1rem;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-.search-icon, .location-icon {
+.search-icon, 
+.location-icon {
   position: absolute;
-  left: 1rem;
+  left: 0.8rem;
   top: 50%;
   transform: translateY(-50%);
   opacity: 0.5;
+  width: 20px;
 }
 
 .search-btn {
   background: #ff6b35;
-  color: rgb(255, 255, 255);
+  color: white;
   border: none;
-  padding: 0 2rem;
+  padding: 0.9rem 1.5rem;
   border-radius: 8px;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.search-btn:hover {
-  background: #e05a2b;
-  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
 }
 
 .stats-container {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: clamp(1rem, 5vw, 3rem);
+  gap: 1.5rem;
+  padding: 0 1rem;
 }
 
 .stat-item {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  min-width: 100px;
 }
 
 .stat-number {
-  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
   font-weight: 700;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.3rem;
 }
 
 .stat-label {
-  font-size: clamp(0.9rem, 2vw, 1rem);
+  font-size: clamp(0.85rem, 3vw, 1rem);
   opacity: 0.8;
+  text-align: center;
 }
-/* Add to bottom of Hero.css */
+
 .location-input {
   position: relative;
+  width: 100%;
 }
 
 .suggestions-dropdown {
@@ -158,10 +161,59 @@
   color: #333;
   cursor: pointer;
   transition: background 0.2s;
+  font-size: 0.9rem;
 }
 
 .suggestions-dropdown li:hover {
   background: #f5f5f5;
 }
 
+/* ========== Responsive Adjustments ========== */
 
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .hero {
+    padding: 1.5rem 0 4rem;
+  }
+
+  .hero-nav {
+    margin-bottom: 3rem;
+  }
+
+  .search-container {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .search-input {
+    flex: 2;
+  }
+
+  .search-btn {
+    width: auto;
+    flex: 1;
+  }
+
+  .hero-text p {
+    margin-bottom: 2.5rem;
+  }
+
+  .stats-container {
+    gap: 2rem;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .search-container {
+    flex-wrap: nowrap;
+  }
+
+  .search-input input {
+    padding: 1rem 1rem 1rem 2.5rem;
+  }
+
+  .stats-container {
+    gap: clamp(1rem, 5vw, 3rem);
+  }
+}

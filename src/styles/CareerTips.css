@@ -9,6 +9,7 @@
   color: #555;
   margin-bottom: 2rem;
   font-size: 1.1rem;
+  line-height: 1.4;
 }
 
 .tip-section {
@@ -23,6 +24,7 @@
 .tip-section h2 {
   color: #2c3e50;
   margin-top: 0;
+  font-size: 1.4rem;
 }
 
 .read-tips-btn {
@@ -35,6 +37,8 @@
   font-size: 0.95rem;
   margin-top: 0.5rem;
   transition: all 0.2s ease;
+  width: auto;
+  display: inline-block;
 }
 
 .read-tips-btn:hover {
@@ -52,6 +56,7 @@
 .tips-content h3 {
   color: #2c3e50;
   margin-top: 0;
+  font-size: 1.2rem;
 }
 
 .tips-content ul {
@@ -61,6 +66,7 @@
 .tips-content li {
   margin-bottom: 0.5rem;
   line-height: 1.5;
+  font-size: 0.95rem;
 }
 
 @keyframes fadeIn {
@@ -68,12 +74,91 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* ========== Responsive Media Queries ========== */
+
+/* Medium devices (tablets, 768px and down) */
 @media (max-width: 768px) {
   .career-tips-container {
-    padding: 1rem;
+    padding: 1.5rem;
+    max-width: 90%;
   }
-  
+
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tip-section {
+    padding: 1.2rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .tip-section h2 {
+    font-size: 1.3rem;
+  }
+
+  .tips-content ul {
+    padding-left: 1.2rem;
+  }
+}
+
+/* Small devices (landscape phones, 576px and down) */
+@media (max-width: 576px) {
+  .career-tips-container {
+    padding: 1rem;
+    max-width: 95%;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+  }
+
   .tip-section {
     padding: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .tip-section h2 {
+    font-size: 1.2rem;
+  }
+
+  .read-tips-btn {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .tips-content {
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+
+  .tips-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .tips-content li {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+}
+
+/* Extra small devices (phones, 400px and down) */
+@media (max-width: 400px) {
+  .career-tips-container {
+    padding: 0.8rem;
+  }
+
+  .tip-section {
+    padding: 0.8rem;
+  }
+
+  .tip-section h2 {
+    font-size: 1.1rem;
+  }
+
+  .tips-content ul {
+    padding-left: 1rem;
   }
 }

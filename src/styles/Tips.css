@@ -1,45 +1,100 @@
 .career-tip-container {
   background: #f8f9fa;
-  border-radius: 8px;
-  padding: 1.5rem;
-  margin: 1rem 0;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: clamp(1.25rem, 3vw, 1.5rem);
+  margin: 1rem auto;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
   text-align: center;
+  width: 90%;
   max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.career-tip-container:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  transform: translateY(-3px);
 }
 
 .career-tip-container h3 {
   color: #2c3e50;
-  margin-bottom: 1rem;
-  font-size: 1.2rem;
+  margin-bottom: clamp(0.75rem, 2vw, 1rem);
+  font-size: clamp(1.1rem, 4vw, 1.3rem);
+  line-height: 1.3;
 }
 
 .tip-text {
-  color: #34495e;
+  color: #4a5568;
   line-height: 1.6;
-  margin-bottom: 1.5rem;
-  font-size: 1rem;
+  margin-bottom: clamp(1.25rem, 3vw, 1.5rem);
+  font-size: clamp(0.95rem, 3vw, 1rem);
+  padding: 0 0.5rem;
 }
 
 .new-tip-btn {
   background: #2e7d32;
   color: white;
   border: none;
-  padding: 0.6rem 1.2rem;
-  border-radius: 4px;
-  font-size: 0.9rem;
+  padding: clamp(0.7rem, 2vw, 0.8rem) clamp(1rem, 3vw, 1.5rem);
+  border-radius: 6px;
+  font-size: clamp(0.9rem, 3vw, 1rem);
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
+  display: inline-block;
+  min-width: 140px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
 }
 
 .new-tip-btn:hover {
   background: #138651;
   transform: translateY(-2px);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
 .new-tip-btn:active {
   transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ===== Tablet (768px+) ===== */
+@media (min-width: 768px) {
+  .career-tip-container {
+    padding: 1.75rem;
+    margin: 1.5rem auto;
+  }
+
+  .new-tip-btn {
+    padding: 0.8rem 1.75rem;
+  }
+}
+
+/* ===== Small Mobile (<=400px) ===== */
+@media (max-width: 400px) {
+  .career-tip-container {
+    width: 95%;
+    padding: 1.1rem;
+  }
+
+  .new-tip-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+/* Animation for new tips */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Add this class dynamically when showing new tips */
+.tip-animate {
+  animation: fadeIn 0.4s ease-out forwards;
 }
